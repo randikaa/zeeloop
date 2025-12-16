@@ -1,0 +1,9 @@
+"use strict";(()=>{var e={};e.id=717,e.ids=[717],e.modules={399:e=>{e.exports=require("next/dist/compiled/next-server/app-page.runtime.prod.js")},517:e=>{e.exports=require("next/dist/compiled/next-server/app-route.runtime.prod.js")},3265:(e,r,t)=>{t.r(r),t.d(r,{originalPathname:()=>d,patchFetch:()=>h,requestAsyncStorage:()=>u,routeModule:()=>l,serverHooks:()=>m,staticGenerationAsyncStorage:()=>c});var i={};t.r(i),t.d(i,{GET:()=>p});var o=t(4465),a=t(3082),n=t(9491);let s=[{url:"/",priority:"1.0",changefreq:"weekly"},{url:"/#pricing",priority:"0.9",changefreq:"weekly"},{url:"/faq",priority:"0.8",changefreq:"monthly"},{url:"/About",priority:"0.7",changefreq:"monthly"},{url:"/revisions",priority:"0.6",changefreq:"monthly"},{url:"/3D-architecture-visualization-studio",priority:"0.9",changefreq:"weekly"}];async function p(e){let{origin:r}=new URL(e.url),t=new Date().toISOString();return new Response(`<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${s.map(({url:e,priority:i,changefreq:o})=>`  <url>
+    <loc>${r}${e}</loc>
+    <lastmod>${t}</lastmod>
+    <changefreq>${o}</changefreq>
+    <priority>${i}</priority>
+  </url>`).join("\n")}
+</urlset>`,{headers:{"Content-Type":"application/xml; charset=utf-8","Cache-Control":"public, max-age=3600"}})}let l=new o.AppRouteRouteModule({definition:{kind:a.x.APP_ROUTE,page:"/sitemap.xml/route",pathname:"/sitemap.xml",filename:"route",bundlePath:"app/sitemap.xml/route"},resolvedPagePath:"C:\\Users\\Randika\\Documents\\nextjs\\zeeloop\\app\\sitemap.xml\\route.tsx",nextConfigOutput:"",userland:i}),{requestAsyncStorage:u,staticGenerationAsyncStorage:c,serverHooks:m}=l,d="/sitemap.xml/route";function h(){return(0,n.patchFetch)({serverHooks:m,staticGenerationAsyncStorage:c})}},4465:(e,r,t)=>{e.exports=t(517)}};var r=require("../../webpack-runtime.js");r.C(e);var t=e=>r(r.s=e),i=r.X(0,[25],()=>t(3265));module.exports=i})();
